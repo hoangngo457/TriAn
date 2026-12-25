@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#42101c" />
+    <meta
+      name="description"
+      content="Một món quà nhỏ, chứa đựng thật nhiều yêu thương."
+    />
+    <title>Tri Ân</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <main class="experience" id="experience">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+      <!-- <header class="topline"><span class="brand" aria-label="Tri Ân"><span class="brand-mark">T</span><span>TRI ÂN</span></span></header> -->
+
+      <section class="intro screen is-active" id="intro" aria-label="Hộp quà">
+        <!-- <div class="intro-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>GỬI ĐẾN BẠN, BẰNG TẤT CẢ YÊU
+            THƯƠNG
+          </p>
+          <h1 id="intro-title">Có một điều<br /><em>muốn gửi đến bạn.</em></h1>
+          <p class="intro-text">
+            Một món quà nho nhỏ, gói ghém những khoảnh khắc thật đẹp. Sẵn sàng
+            mở ra chưa?
+          </p>
+          <button class="open-button" id="openGift" type="button">
+            <span>Mở món quà</span
+            ><span class="button-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div> -->
+        <button
+          class="gift-stage"
+          id="giftButton"
+          type="button"
+          aria-label="Chạm để mở hộp quà"
+        >
+          <span class="gift-halo"></span><span class="gift-shadow"></span>
+          <span class="gift-box">
+            <span class="gift-lid"
+              ><span class="lid-ribbon"></span><span class="lid-bow"></span
+            ></span>
+            <span class="gift-body"
+              ><span class="body-ribbon"></span
+              ><span class="gift-front-shine"></span
+            ></span>
+          </span>
+          <span class="gift-spark gs-one">✧</span
+          ><span class="gift-spark gs-two">✦</span
+          ><span class="gift-spark gs-three">✧</span>
+        </button>
+      </section>
+
+      <section class="welcome screen" id="welcome" aria-live="polite">
+        <span class="welcome-star">✦</span>
+        <!-- <p class="eyebrow">MÓN QUÀ ĐÃ ĐƯỢC MỞ RA</p> -->
+        <h2>Congratulations<span>!</span></h2>
+        <!-- <p>Những khoảnh khắc đẹp đang chờ bạn.</p> -->
+      </section>
+
+      <section
+        class="viewer screen"
+        id="viewer"
+        aria-live="polite"
+        aria-label="Album kỷ niệm"
+      >
+        <div class="viewer-heading">
+          <p class="eyebrow">
+            <span class="eyebrow-line"></span>Hãy tri ân sự đóng góp
+          </p>
+        </div>
+        <button
+          class="photo-stage"
+          id="photoStage"
+          type="button"
+          aria-label="Chạm để xem ảnh tiếp theo"
+        >
+          <img id="currentPhoto" alt="Khoảnh khắc đáng nhớ" draggable="false" />
+          <span class="photo-vignette"></span
+          ><span class="photo-counter" id="photoCounter"></span>
+          <span class="photo-tap">CHẠM ĐỂ TIẾP TỤC <span>↗</span></span>
+          <span class="photo-loading" id="photoLoading"
+            >Đang chuẩn bị món quà…</span
+          >
+        </button>
+        <!-- <p class="viewer-note">Mỗi khung hình là một điều đáng nhớ.</p> -->
+        <div
+          class="viewer-progress"
+          id="viewerProgress"
+          aria-hidden="true"
+        ></div>
+        <button class="retry-button" id="retryButton" type="button" hidden>
+          Thử tải album lần nữa
+        </button>
+      </section>
+
+      <section class="finale screen" id="finale" aria-labelledby="finale-title">
+        <div class="finale-heading">
+          <span class="finale-star">✦</span>
+          <!-- <p class="eyebrow">TỪ TRÁI TIM, GỬI ĐẾN BẠN</p> -->
+          <h2 id="finale-title">Congratulations<span>!</span></h2>
+          <!-- <p class="finale-sub">
+            Cảm ơn vì đã tạo nên những khoảnh khắc thật đẹp.
+          </p> -->
+        </div>
+        <div class="gallery" id="gallery"></div>
+        <button class="replay-button" id="replayButton" type="button">
+          <span>↺</span> Xem lại từ đầu
+        </button>
+        <!-- <p class="final-signoff">MỘT MÓN QUÀ NHỎ · MỘT LỜI CẢM ƠN LỚN</p> -->
+      </section>
+      <div class="toast" id="toast" role="status"></div>
+    </main>
+  </body>
+</html>

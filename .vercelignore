@@ -1,0 +1,7 @@
+.sound/
+.env*
+tests/
+dev.mjs
+README.md
+*credentials*.json
+service-account*.json

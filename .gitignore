@@ -1,0 +1,6 @@
+.env*
+.sound/
+.vercel/
+node_modules/
+*credentials*.json
+service-account*.json
